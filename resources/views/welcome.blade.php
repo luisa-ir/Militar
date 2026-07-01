@@ -24,7 +24,7 @@
 </head>
 <body>
 
-    <h1>Bienvenido al Sistema de Gestión Militar</h1>
+    <h1>¡Bienvenido al Sistema de Gestión Militar!</h1>
 
 </body>
 </html>
